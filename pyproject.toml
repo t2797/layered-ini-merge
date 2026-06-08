@@ -1,0 +1,12 @@
+[project]
+name = 'layered-ini-merge'
+version = '0.1.0'
+description = 'Merge layered INI configuration files.'
+requires-python = '>=3.10'
+authors = [{ name = 'Owen Hayes' }]
+
+[project.scripts]
+inimerge = 'inimerge:main'
+
+[tool.setuptools]
+py-modules = ['inimerge']
