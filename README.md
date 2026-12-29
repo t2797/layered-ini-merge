@@ -25,6 +25,8 @@ The command prints a one-line summary unless `--quiet` is used.
 | `0` | Merge completed and output was written |
 | `2` | An input file could not be read or parsed |
 
+Duplicate sections or keys inside one file are parse errors and also return `2`.
+
 ## Input example
 
 `base.ini`
